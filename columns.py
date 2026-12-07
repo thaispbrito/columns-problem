@@ -1,6 +1,29 @@
 def top_column(matrix):
-  # Write your solution here! 
-  pass
+
+  max_sum = float('-inf')
+  idx = 0
+
+  for col in range(len(matrix[0])):
+    curr_sum = 0
+
+    for row in range(len(matrix)):
+      curr_sum += matrix[row][col]
+
+    if curr_sum > max_sum:
+      max_sum = curr_sum
+      idx = col
+
+      
+
+  return idx 
+
+# Time complexity: O(n * m), where n is the number of rows
+# and m is the number of columns. We iterate through every
+# element in the matrix exactly once.
+
+# Space complexity: O(1), since we only use a fixed number
+# of variables and don't create additional data structures
+# that grow with the input size.
 
 
 # Test cases
