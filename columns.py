@@ -13,8 +13,6 @@ def top_column(matrix):
       max_sum = curr_sum
       idx = col
 
-      
-
   return idx 
 
 # Time complexity: O(n * m), where n is the number of rows
